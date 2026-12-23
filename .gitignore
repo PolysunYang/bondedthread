@@ -1,0 +1,10 @@
+# Local temporary / tooling files
+_edge*/
+_edgeprofile*/
+_shot*.png
+_crop*.png
+_bag_*.png
+_hero*.png
+_logo*.png
+_*.html
+_dom*.txt

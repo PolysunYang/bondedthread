@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://polysunyang.github.io/bondedthread/sitemap.xml
